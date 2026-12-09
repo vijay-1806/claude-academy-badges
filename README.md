@@ -85,4 +85,22 @@ A curated portfolio of verified Anthropic / Claude Academy badges earned by **Vi
       <a href="https://academy.claude.com/verify/fe3d27e3d8310c86e1829ae4c1249adb">Verify Credential ↗</a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/dc80da37e5004e118fe3a2b4a459e408">
+        <img src="assets/ai-capabilities-and-limitations.png" width="140" alt="AI capabilities and limitations" />
+      </a><br />
+      <strong>AI capabilities and limitations</strong><br />
+      <sub>Claude Academy · Dec 9, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/dc80da37e5004e118fe3a2b4a459e408">Verify Credential ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/d077fe268d38b7bd0ff2d112fbdaaf02">
+        <img src="assets/building-effective-human-agent-teams.png" width="140" alt="Building effective human-agent teams (beta)" />
+      </a><br />
+      <strong>Building effective human-agent teams (beta)</strong><br />
+      <sub>Claude Academy · Dec 9, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/d077fe268d38b7bd0ff2d112fbdaaf02">Verify Credential ↗</a>
+    </td>
+  </tr>
 </table>
