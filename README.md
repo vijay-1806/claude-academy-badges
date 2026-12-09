@@ -1,0 +1,88 @@
+# Certifications & Badges Showcase
+
+A curated portfolio of verified Anthropic / Claude Academy badges earned by **Vijayaragavan G**.
+
+---
+
+## Anthropic / Claude Academy Specializations
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/52e8ee8e73d903447e07de09f67c3cf3">
+        <img src="assets/claude-101.png" width="140" alt="Claude 101" />
+      </a><br />
+      <strong>Claude 101</strong><br />
+      <sub>Claude Academy · Dec 4, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/52e8ee8e73d903447e07de09f67c3cf3">Verify Credential ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/b59af416097ac0afbbd76b4012e83899">
+        <img src="assets/claude-code-101.png" width="140" alt="Claude Code 101" />
+      </a><br />
+      <strong>Claude Code 101</strong><br />
+      <sub>Claude Academy · Dec 4, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/b59af416097ac0afbbd76b4012e83899">Verify Credential ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/a31ef5bbd9fd674d38787c34e062abfc">
+        <img src="assets/claude-code-in-action.png" width="140" alt="Claude Code in Action" />
+      </a><br />
+      <strong>Claude Code in Action</strong><br />
+      <sub>Claude Academy · Dec 7, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/a31ef5bbd9fd674d38787c34e062abfc">Verify Credential ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/42a5c368cbdfb5376e4d16a25ca24023">
+        <img src="assets/claude-platform-101.png" width="140" alt="Claude Platform 101" />
+      </a><br />
+      <strong>Claude Platform 101</strong><br />
+      <sub>Claude Academy · Dec 4, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/42a5c368cbdfb5376e4d16a25ca24023">Verify Credential ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/796938d838582c32b913f17880259119">
+        <img src="assets/introduction-to-claude-cowork.png" width="140" alt="Introduction to Claude Cowork" />
+      </a><br />
+      <strong>Introduction to Claude Cowork</strong><br />
+      <sub>Claude Academy · Dec 6, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/796938d838582c32b913f17880259119">Verify Credential ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/b2d2f723d7ed3263fbd442a0d797956c">
+        <img src="assets/introduction-to-claude-tag.png" width="140" alt="Introduction to Claude Tag" />
+      </a><br />
+      <strong>Introduction to Claude Tag</strong><br />
+      <sub>Claude Academy · Dec 6, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/b2d2f723d7ed3263fbd442a0d797956c">Verify Credential ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/51694664d15424eb4afddb3eb26a3980">
+        <img src="assets/introduction-to-evals.png" width="140" alt="Introduction to evals" />
+      </a><br />
+      <strong>Introduction to evals</strong><br />
+      <sub>Claude Academy · Dec 7, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/51694664d15424eb4afddb3eb26a3980">Verify Credential ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/af968ad77e730b1958b8c7279e33e9bd">
+        <img src="assets/introduction-to-model-context-protocol.png" width="140" alt="Introduction to Model Context Protocol" />
+      </a><br />
+      <strong>Introduction to Model Context Protocol</strong><br />
+      <sub>Claude Academy · Dec 6, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/af968ad77e730b1958b8c7279e33e9bd">Verify Credential ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/fe3d27e3d8310c86e1829ae4c1249adb">
+        <img src="assets/model-context-protocol-advanced-topics.png" width="140" alt="Model Context Protocol: Advanced Topics" />
+      </a><br />
+      <strong>Model Context Protocol: Advanced Topics</strong><br />
+      <sub>Claude Academy · Dec 6, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/fe3d27e3d8310c86e1829ae4c1249adb">Verify Credential ↗</a>
+    </td>
+  </tr>
+</table>
