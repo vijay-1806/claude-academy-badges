@@ -102,5 +102,65 @@ A curated portfolio of verified Anthropic / Claude Academy badges earned by **Vi
       <sub>Claude Academy · Dec 9, 2026</sub><br />
       <a href="https://academy.claude.com/verify/d077fe268d38b7bd0ff2d112fbdaaf02">Verify Credential ↗</a>
     </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/cfc1ad863c48c4ac348953811ca06d85">
+        <img src="assets/ai-fluency-for-builders.png" width="140" alt="AI Fluency for builders" />
+      </a><br />
+      <strong>AI Fluency for builders</strong><br />
+      <sub>Claude Academy · Dec 13, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/cfc1ad863c48c4ac348953811ca06d85">Verify Credential ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/acb8dbddc029645cea173111c628d221">
+        <img src="assets/ai-fluency-for-creative-work.png" width="140" alt="AI Fluency for creative work" />
+      </a><br />
+      <strong>AI Fluency for creative work</strong><br />
+      <sub>Claude Academy · Dec 13, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/acb8dbddc029645cea173111c628d221">Verify Credential ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/a42e28fc1a273a57cc330a4148322452">
+        <img src="assets/ai-fluency-framework-foundations.png" width="140" alt="AI Fluency: Framework and foundations" />
+      </a><br />
+      <strong>AI Fluency: Framework and foundations</strong><br />
+      <sub>Claude Academy · Dec 10, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/a42e28fc1a273a57cc330a4148322452">Verify Credential ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/06298d7b2135793a8927808d3aad32f7">
+        <img src="assets/building-with-the-claude-api.png" width="140" alt="Building with the Claude API" />
+      </a><br />
+      <strong>Building with the Claude API</strong><br />
+      <sub>Claude Academy · Dec 10, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/06298d7b2135793a8927808d3aad32f7">Verify Credential ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/629e49bf08615279389bba7f7be628f3">
+        <img src="assets/claude-with-google-cloud-s-vertex-ai.png" width="140" alt="Claude on Google Cloud" />
+      </a><br />
+      <strong>Claude on Google Cloud</strong><br />
+      <sub>Claude Academy · Dec 13, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/629e49bf08615279389bba7f7be628f3">Verify Credential ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/a3d8287b82e4457e1ee09867ac4363c1">
+        <img src="assets/tool-use-with-the-messages-api.png" width="140" alt="Tool use with the Messages API" />
+      </a><br />
+      <strong>Tool use with the Messages API</strong><br />
+      <sub>Claude Academy · Dec 10, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/a3d8287b82e4457e1ee09867ac4363c1">Verify Credential ↗</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://academy.claude.com/verify/074bf3bc5a8fec6ff49568a32d9c1b76">
+        <img src="assets/deploying-claude-enterprise-with-confidence.png" width="140" alt="Deploying Claude Enterprise with confidence: The five decisions that shape your rollout" />
+      </a><br />
+      <strong>Deploying Claude Enterprise with confidence: The five decisions that shape your rollout</strong><br />
+      <sub>Claude Academy · Dec 8, 2026</sub><br />
+      <a href="https://academy.claude.com/verify/074bf3bc5a8fec6ff49568a32d9c1b76">Verify Credential ↗</a>
+    </td>
   </tr>
 </table>
